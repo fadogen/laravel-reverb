@@ -6,8 +6,10 @@ compatible with the minimum supported interpreter.
 
 This repository owns the application and its committed `composer.lock`.
 Dependabot proposes dependency updates, including Laravel and the transitive
-runtime packages, once a release is a week old. Major updates open individual
-pull requests. Changes are validated before merging.
+runtime packages, once a release is a week old. The cooldown policy in
+`composer.json` holds every `composer update` and `composer require` to the same
+week, transitive packages included, and needs Composer 2.11 or later. Major
+updates open individual pull requests. Changes are validated before merging.
 
 The packaging workflow in [fouteox/fadogen-binaries](https://github.com/fouteox/fadogen-binaries)
 downloads an immutable revision of this repository and runs `composer install`
