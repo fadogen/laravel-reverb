@@ -9,7 +9,7 @@ Dependabot proposes dependency updates, including Laravel and the transitive
 runtime packages, once a release is a week old. Major updates open individual
 pull requests. Changes are validated before merging.
 
-The packaging workflow in [fadogen/binaries](https://github.com/fadogen/binaries)
+The packaging workflow in [fouteox/fadogen-binaries](https://github.com/fouteox/fadogen-binaries)
 downloads an immutable revision of this repository and runs `composer install`
 against that lockfile. It qualifies the final archive, publishes it and updates
 Fadogen's existing `metadata-reverb.json` catalogue. Source or dependency changes
